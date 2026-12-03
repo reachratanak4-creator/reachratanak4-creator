@@ -13,7 +13,7 @@
 
 ### 🧑‍💻 About Me
 
-* 🌱 Currently building responsive web interfaces, software projects, and embedded hardware prototypes
+* 🌱 
 * 🛠️ Working across frontend web development, systems programming, and microcontrollers
 * 📫 Reach me directly at **[reachratanak4@gmail.com](mailto:reachratanak4@gmail.com)**
 
@@ -31,7 +31,3 @@
 
 ### 📊 GitHub Stats
 
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=reachratanak4-creator&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=reachratanak4-creator&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
