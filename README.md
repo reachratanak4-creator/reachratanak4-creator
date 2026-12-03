@@ -23,7 +23,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,python,c,cpp,arduino,linux,git,vscode,ps&theme=dark" alt="Languages and Tools" />
+    <img src="https://skillicons.dev/icons?i=html,css,python,c,cpp,arduino,linux,vscode,ps&theme=dark" alt="Languages and Tools" />
   </a>
 </p>
 <p align="left">
