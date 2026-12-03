@@ -13,7 +13,7 @@
 
 ### 🧑‍💻 About Me
 
-* 🌱 
+* 🌱 Currently building responsive web interfaces, software projects, and embedded hardware prototypes
 * 🛠️ Working across frontend web development, systems programming, and microcontrollers
 * 📫 Reach me directly at **[reachratanak4@gmail.com](mailto:reachratanak4@gmail.com)**
 
@@ -24,6 +24,11 @@
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=html,css,js,python,c,cpp,arduino,linux,git,vscode&theme=dark" alt="Languages and Tools" />
+  </a>
+</p>
+<p align="left">
+  <a href="https://scratch.mit.edu/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Scratch_3-242938?style=for-the-badge&logo=scratch&logoColor=F9A73E" alt="Scratch 3" />
   </a>
 </p>
 
